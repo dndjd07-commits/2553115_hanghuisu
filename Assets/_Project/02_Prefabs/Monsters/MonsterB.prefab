@@ -331,8 +331,8 @@ MonoBehaviour:
   groundCheckDistance: 0.25
   hurtBoxSize: {x: 1.6, y: 1.4}
   hurtBoxOffset: {x: 0, y: 1.35}
-  attack1BoxSize: {x: 3.1, y: 1.69}
-  attack1BoxOffset: {x: -1.35, y: 0.8}
+  attack1BoxSize: {x: 4.4, y: 1.77}
+  attack1BoxOffset: {x: -2.37, y: 0.8}
   attack2BoxSize: {x: 5.2, y: 2.4}
   attack2BoxOffset: {x: -2.6, y: 1.2}
   hpDisplayHeightOverride: 3.43

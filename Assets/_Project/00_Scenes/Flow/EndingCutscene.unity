@@ -1118,8 +1118,8 @@ MonoBehaviour:
     video: {fileID: 0}
   - image: {fileID: 21300000, guid: e215a7be7857a9a448565da7ab16a680, type: 3}
     video: {fileID: 0}
-  - image: {fileID: 21300000, guid: bd4e487596346b540a82b16529b6e54e, type: 3}
-    video: {fileID: 0}
+  - image: {fileID: 0}
+    video: {fileID: 32900000, guid: 7e670c5f1f69fb943968f98d7982100c, type: 3}
   - image: {fileID: 21300000, guid: a19a41895c2d1c3469e86b62d3356144, type: 3}
     video: {fileID: 0}
   - image: {fileID: 21300000, guid: 1e59accd04752f2499b400ded38bb14c, type: 3}
